@@ -47,32 +47,50 @@ body {
     font-size: 4rem;
     letter-spacing: 1px;
     margin-bottom: 10px;
-    animation: slideUp 5s ease forwards;
+    animation: slidedown 2s ease forwards;
     opacity: 0;
 }
 
 .content p {
     font-size: 1.2rem;
     margin-bottom: 20px;
-    animation: slideUp 5s ease forwards;
+    animation: slidedown 2s ease forwards;
     opacity: 0;
+}
+/* #p{
+    margin-top: 50px;
+    line-height: 30px;
+    animation: slideright 3s ease forwards;
+    opacity: 0;
+} */
+/* Text Slide Animation */
+@keyframes slidedown {
+    0% {
+        transform: translatey(-500px);
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
 }
 #p{
     margin-top: 50px;
     line-height: 30px;
+    animation: slideright 4s ease forwards;
+    opacity: 0;
 }
-/* Text Slide Animation */
-@keyframes slideUp {
+@keyframes slideright {
     0% {
-        transform: translatey(-500px);
-        opacity: 0;
+        transform: translatex(-700px);
+        opacity: 0.9;
     }
     100% {
         transform: translateY(0);
         opacity: 1;
     }
 }
-
 /* ---------- Button ---------- */
 .btn {
     display: inline-block;
@@ -82,12 +100,22 @@ body {
     font-size: 1rem;
     border-radius: 30px;
     text-decoration: none;
-    transition: 5s ease;
-     animation: slideUp 2s ease forwards;
+    transition: 3s ease;
+     animation: slideUp 5s ease forwards;
     opacity: 0;
 }
 
 .btn:hover {
     background: #ff2e24;
     transform: scale(1.1);
+}
+@keyframes slideUp {
+    0% {
+        transform: translatey(500px);
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
